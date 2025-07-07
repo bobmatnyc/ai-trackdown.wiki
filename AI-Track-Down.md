@@ -1,4 +1,4 @@
-# AI Track Down: Revolutionary Task Management for the AI Development Era
+# AI Track Down: Task Management for the AI Development Era
 
 > **Documentation-only framework providing templates, examples, and patterns for AI-native project management**
 
